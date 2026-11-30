@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PACKLABS - Customer Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="register-page">
+
+    <div class="register-container">
+
+        <div class="register-header">
+            <h1>PACKLABS</h1>
+            <p>PACKAGING SOLUTIONS</p>
+        </div>
+
+        <div class="register-content">
+
+            <h2>Create Customer Account</h2>
+            <p>Register with PACKLABS to access our services.</p>
+
+            <form id="registerForm">
+
+                <label>Company Name *</label>
+                <input type="text" name="company_name"
+                       placeholder="Enter company name" required>
+
+                <label>Contact Person *</label>
+                <input type="text" name="contact_person"
+                       placeholder="Enter contact person name" required>
+
+                <label>Business Email *</label>
+                <input type="email" name="email"
+                       placeholder="Enter business email" required>
+
+                <label>Mobile Number *</label>
+                <input type="tel" name="mobile"
+                       placeholder="Enter mobile number"
+                       pattern="[0-9]{10}" maxlength="10" required>
+
+                <label>GST Number (Optional)</label>
+                <input type="text" name="gst"
+                       placeholder="Enter GST number">
+
+                <label>Password *</label>
+                <input type="password" id="password"
+                       name="password"
+                       placeholder="Create password"
+                       minlength="8" required>
+
+                <label>Confirm Password *</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm password" required>
+
+                <button type="submit">CREATE ACCOUNT</button>
+
+            </form>
+
+            <div class="register-footer-link">
+                Already registered?
+                <a href="customer-login.html">Login here</a>
+            </div>
+
+        </div>
+
+        <div class="register-bottom">
+            © PACKLABS | All Rights Reserved
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById("registerForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const password =
+                document.getElementById("password").value;
+
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+                return;
+            }
+
+            alert("Registration form is ready. Database connection is pending.");
+
+        });
+    </script>
+
+</body>
+</html>

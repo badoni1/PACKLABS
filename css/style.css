@@ -1,0 +1,485 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263445;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background: #142b45;
+    color: white;
+    padding: 16px 7%;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c5d5e5;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f2b84b;
+}
+
+.nav-button {
+    background: #e5a83b;
+    color: #142b45;
+    padding: 10px 17px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 440px;
+    background: linear-gradient(120deg, #142b45, #315777);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 65px 9%;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero h2 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e0e8f0;
+    margin-bottom: 28px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #e5a83b;
+    color: #142b45;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #142b45;
+    font-size: 32px;
+}
+
+.section-heading p {
+    color: #6b7886;
+    margin-top: 8px;
+}
+
+.about {
+    background: #f4f7fa;
+    text-align: center;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    border: 1px solid #e1e7ed;
+    border-radius: 9px;
+    overflow: hidden;
+    background: white;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #e8edf2;
+}
+
+.product-card h3 {
+    color: #142b45;
+    padding: 15px 17px 5px;
+}
+
+.product-card p {
+    padding: 0 17px 20px;
+    color: #687687;
+    font-size: 14px;
+}
+
+.facilities {
+    background: #f4f7fa;
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.facility-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e1e7ed;
+}
+
+.facility-card h3 {
+    color: #142b45;
+    margin-bottom: 10px;
+}
+
+.quality {
+    background: #142b45;
+    color: white;
+    text-align: center;
+}
+
+.quality h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.quality p {
+    max-width: 800px;
+    margin: auto;
+    color: #d8e2ec;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #0d1d30;
+    color: white;
+    padding: 28px 8%;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: #c5d5e5;
+}
+
+@media (max-width: 850px) {
+    .header-container {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .products,
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .products,
+    .facility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+}
+
+/* PACKLABS CUSTOMER LOGIN */
+
+.login-page {
+    margin: 0;
+    padding: 30px 15px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef2f6;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+.login-header {
+    background: #132b49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.login-header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.login-header p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.login-content {
+    padding: 30px;
+}
+
+.login-content h2 {
+    text-align: center;
+    color: #132b49;
+}
+
+.login-content > p {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+.login-content label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.login-content input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    margin-top: 12px;
+    color: #173b63;
+    font-size: 13px;
+}
+
+.login-content button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #173b63;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-content button:hover {
+    background: #245786;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.register-link a {
+    color: #173b63;
+    font-weight: bold;
+}
+
+.login-footer {
+    text-align: center;
+    padding: 15px;
+    background: #f5f5f5;
+    font-size: 12px;
+    color: #777;
+}
+
+/* PACKLABS CUSTOMER REGISTRATION */
+
+.register-page {
+    min-height: 100vh;
+    padding: 30px 15px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef2f6;
+    font-family: Arial, sans-serif;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+.register-header {
+    background: #132b49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.register-header h1 {
+    letter-spacing: 2px;
+}
+
+.register-header p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.register-content {
+    padding: 30px;
+}
+
+.register-content h2 {
+    text-align: center;
+    color: #132b49;
+    margin-bottom: 8px;
+}
+
+.register-content > p {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.register-content label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.register-content input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.register-content input:focus {
+    outline: none;
+    border-color: #245786;
+    box-shadow: 0 0 4px rgba(36,87,134,0.2);
+}
+
+.register-content button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #173b63;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-content button:hover {
+    background: #245786;
+}
+
+.register-footer-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+}
+
+.register-footer-link a {
+    color: #173b63;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-bottom {
+    text-align: center;
+    padding: 15px;
+    background: #f5f5f5;
+    font-size: 12px;
+    color: #777;
+}
+
+@media (max-width: 480px) {
+    .register-content {
+        padding: 22px 18px;
+    }
+}
