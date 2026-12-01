@@ -22,7 +22,7 @@
             <h2>Create Customer Account</h2>
             <p>Register with PACKLABS to access our services.</p>
 
-            <form id="registerForm">
+            <form id="registerForm" action="register.php" method="POST">
 
                 <label>Company Name *</label>
                 <input type="text" name="company_name"
@@ -53,7 +53,8 @@
 
                 <label>Confirm Password *</label>
                 <input type="password" id="confirmPassword"
-                       placeholder="Confirm password" required>
+       name="confirm_password"
+       placeholder="Confirm password" required>
 
                 <button type="submit">CREATE ACCOUNT</button>
 
@@ -72,27 +73,7 @@
 
     </div>
 
-    <script>
-        document.getElementById("registerForm")
-        .addEventListener("submit", function(event) {
-
-            event.preventDefault();
-
-            const password =
-                document.getElementById("password").value;
-
-            const confirmPassword =
-                document.getElementById("confirmPassword").value;
-
-            if (password !== confirmPassword) {
-                alert("Passwords do not match!");
-                return;
-            }
-
-            alert("Registration form is ready. Database connection is pending.");
-
-        });
-    </script>
+   
 
 </body>
 </html>
