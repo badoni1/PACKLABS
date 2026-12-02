@@ -20,18 +20,30 @@
             <p>PACKAGING SOLUTIONS</p>
         </div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#products">Products</a>
-            <a href="#facilities">Facilities</a>
-            <a href="#quality">Quality</a>
-            <a href="#contact">Contact</a>
-            <a href="customer-login.html" class="nav-button">Customer Login</a>
+       
         </nav>
+
+        <!-- PACKLABS ANALOG CLOCK -->
+        <div class="header-clock">
+            <div class="analog-clock">
+                <span class="clock-number n12">12</span>
+                <span class="clock-number n3">3</span>
+                <span class="clock-number n6">6</span>
+                <span class="clock-number n9">9</span>
+
+                <div class="clock-hand hour-hand" id="hourHand"></div>
+                <div class="clock-hand minute-hand" id="minuteHand"></div>
+                <div class="clock-hand second-hand" id="secondHand"></div>
+                <div class="clock-pin"></div>
+            </div>
+
+            <div class="clock-label">INDIA (IST)</div>
+            <div id="digitalTime" class="digital-time">--:--:--</div>
+        </div>
 
     </div>
 </header>
+
 
 <main>
 
@@ -193,5 +205,43 @@
     <p>Pharmaceutical Packaging Solutions</p>
 </footer>
 
+<script>
+function updatePacklabsClock() {
+
+    const now = new Date();
+
+    const time = new Date(
+        now.toLocaleString("en-US", {
+            timeZone: "Asia/Kolkata"
+        })
+    );
+
+    const hours = time.getHours();
+    const minutes = time.getMinutes();
+    const seconds = time.getSeconds();
+
+    document.getElementById("hourHand").style.transform =
+        `translateX(-50%) rotate(${(hours % 12) * 30 + minutes * 0.5}deg)`;
+
+    document.getElementById("minuteHand").style.transform =
+        `translateX(-50%) rotate(${minutes * 6 + seconds * 0.1}deg)`;
+
+    document.getElementById("secondHand").style.transform =
+        `translateX(-50%) rotate(${seconds * 6}deg)`;
+
+    document.getElementById("digitalTime").textContent =
+        time.toLocaleTimeString("en-IN", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: true
+        });
+}
+
+updatePacklabsClock();
+setInterval(updatePacklabsClock, 1000);
+</script>
 </body>
 </html>
+
+
