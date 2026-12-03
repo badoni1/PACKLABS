@@ -1,0 +1,256 @@
+
+/* CONTACT COMPANY BANNER */
+
+.contact-banner {
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 30, 50, 0.60);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.banner-overlay h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.banner-overlay p {
+    font-size: 17px;
+}
+
+
+/* LOCATION SECTION */
+
+.contact-location {
+    padding: 65px 7%;
+    background: #f5f7fa;
+}
+
+.location-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.location-heading h2 {
+    font-size: 30px;
+    color: #142b45;
+    margin-bottom: 8px;
+}
+
+.location-heading p {
+    color: #667788;
+}
+
+.location-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+
+/* COMPANY ADDRESS */
+
+.company-address {
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.company-address h2 {
+    color: #142b45;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.company-address h3 {
+    color: #142b45;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.company-address p {
+    color: #526273;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.address-detail {
+    margin-top: 25px;
+}
+
+.direction-button {
+    display: inline-block;
+    background: #142b45;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.direction-button:hover {
+    background: #e63946;
+}
+
+
+/* GOOGLE MAP */
+
+.company-map {
+    min-height: 430px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+
+.company-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    display: block;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form-section {
+    padding: 70px 7%;
+    background: white;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-heading h2 {
+    font-size: 30px;
+    color: #142b45;
+    margin-bottom: 10px;
+}
+
+.form-heading p {
+    color: #667788;
+}
+
+.enquiry-form {
+    max-width: 850px;
+    margin: auto;
+    background: #f5f7fa;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #142b45;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd4dd;
+    border-radius: 4px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #142b45;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background: #142b45;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: #e63946;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .contact-banner {
+        height: 250px;
+    }
+
+    .banner-overlay h2 {
+        font-size: 27px;
+    }
+
+    .location-container {
+        grid-template-columns: 1fr;
+    }
+
+    .company-map {
+        min-height: 350px;
+    }
+
+    .company-map iframe {
+        min-height: 350px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .enquiry-form {
+        padding: 25px 18px;
+    }
+
+    .contact-location,
+    .contact-form-section {
+        padding: 45px 5%;
+    }
+
+}
