@@ -26,10 +26,7 @@
         <!-- PACKLABS ANALOG CLOCK -->
         <div class="header-clock">
             <div class="analog-clock">
-                <span class="clock-number n12">12</span>
-                <span class="clock-number n3">3</span>
-                <span class="clock-number n6">6</span>
-                <span class="clock-number n9">9</span>
+                
 
                 <div class="clock-hand hour-hand" id="hourHand"></div>
                 <div class="clock-hand minute-hand" id="minuteHand"></div>
@@ -37,8 +34,8 @@
                 <div class="clock-pin"></div>
             </div>
 
-            <div class="clock-label">INDIA (IST)</div>
-            <div id="digitalTime" class="digital-time">--:--:--</div>
+            <div class="clock-label">"Nothing comes before its time, and nothing beyond one's destiny."</div>
+           
         </div>
 
     </div>
@@ -229,13 +226,7 @@ function updatePacklabsClock() {
     document.getElementById("secondHand").style.transform =
         `translateX(-50%) rotate(${seconds * 6}deg)`;
 
-    document.getElementById("digitalTime").textContent =
-        time.toLocaleTimeString("en-IN", {
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit",
-            hour12: true
-        });
+   
 }
 
 updatePacklabsClock();
